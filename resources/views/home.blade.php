@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home')
+@section('title', 'Laravel CRUD app')
 
 @section('content')
     <h1>Product catalog</h1>
