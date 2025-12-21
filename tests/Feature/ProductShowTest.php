@@ -10,8 +10,7 @@ class ProductShowTest extends TestCase
 {
     use RefreshDatabase;
 
-    /** @test */
-    public function product_page_can_be_opened()
+    public function test_product_page_can_be_opened()
     {
         $product = Product::create([
             'name' => 'MacBook',

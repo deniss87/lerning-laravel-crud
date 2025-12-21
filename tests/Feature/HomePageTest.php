@@ -10,8 +10,7 @@ class HomePageTest extends TestCase
 {
     use RefreshDatabase;
 
-    /** @test */
-    public function home_page_displays_products()
+    public function test_home_page_displays_products()
     {
         Product::create([
             'name' => 'Test Product',
