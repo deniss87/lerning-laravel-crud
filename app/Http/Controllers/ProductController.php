@@ -5,7 +5,6 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\Product;
 
-
 class ProductController extends Controller
 {
     /**
@@ -34,6 +33,8 @@ class ProductController extends Controller
             'description' => 'nullable|string',
             'price' => 'required|numeric|min:0',
         ]);
+
+        $data['user_id'] = $request->user()->id;
 
         Product::create($data);
 

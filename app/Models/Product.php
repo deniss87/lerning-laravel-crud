@@ -11,6 +11,7 @@ class Product extends Model
         'description',
         'image',
         'price',
+        'user_id',
     ];
 
     public function user()
